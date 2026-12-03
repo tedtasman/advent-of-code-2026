@@ -47,7 +47,7 @@ begin
     read(F, Current);
     
     Moves := 0;
-    I := 2;
+    I := 2; (*WHY does this need to start at 2??*)
     (*This is a terrible way to do this, but idk how to do a hashmap in pascal*)
     while not eof(F) do
     begin
@@ -88,8 +88,8 @@ begin
     for i := 1 to YCount do appendstr(Rearranged, 'y');
     for i := 1 to OCount do appendstr(Rearranged, 'o');
     Moves := 0;
-    I := 2;
-    J := 1;
+    I := 2; (*Again no clue why these are the initializations that work*)
+    J := 1; (*Is Pascal 1-indexed?*)
     while (J <= Length(Rearranged)) do
     begin
         if (Pattern[I] = Rearranged[J]) then
