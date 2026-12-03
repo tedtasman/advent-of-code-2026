@@ -1,0 +1,2 @@
+#include <stdio.h> 
+typedef int I;typedef char K;I n(FILE*f){K c=fgetc(f);return c!='\n'&&c!=EOF;}I main(I C,char*A[]){FILE*f=fopen(A[1],"r");I d='#';I w,h,i,x,y,j,a,s;while(n(f))w++;rewind(f);I p=w+2;K b[p];while(fgets(b,p,f))h++;rewind(f);K g[h][p];while(fgets(g[i],p,f))i++;fclose(f);for(s=1;s<w;s++){for(a=0;a<s;a++){for(i=0;i<h-s;i++){for(j=0;j<w-s;j++){if(g[i][j+a]==d&&g[i+a][j+s]==d&&g[i+s-a][j]==d&&g[i+s][j+s-a]==d){if(!a)x++;y++;}}}}}printf("%d %d",x,y);}
